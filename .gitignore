@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+
+# Virtual environments
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and IDE
+.vscode/
+
+# Generated model / media artifacts
+dataset/media/output/
+
+# Hugging Face / ML caches
+.cache/
+.huggingface/
+torch_cache/

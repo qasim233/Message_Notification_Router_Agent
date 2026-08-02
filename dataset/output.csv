@@ -1,0 +1,111 @@
+message_id,action,message_type,reason,confidence,evidence_message_ids
+msg_023,notify,payment,Verified business message with payment or refund signal,0.8800,message_0243
+msg_091,mute,scam,"Credential phishing, low trust, unverified",0.9300,message_0238
+msg_090,digest,personal,The message is a personal inquiry about a package mix-up with low urgency and no strong indicators of importance.,0.8000,none
+msg_048,notify,urgent,Group admin message with time pressure in important group,0.9400,message_0151;message_0100;message_0152
+msg_040,mute,forward,High forwarded count and low sender trust,0.8400,message_0136
+msg_075,digest,business_update,Verified business update without urgent payment signal,0.7700,message_0206;message_0205
+msg_005,notify,urgent,"The message contains time pressure and is related to collecting an item, which is urgent.",0.9500,message_0065;message_0049;message_0066
+msg_104,notify,personal,"The message contains a request with a time pressure and involves personal items, requiring immediate attention.",0.9500,message_0224;message_0050
+msg_069,mute,forward,High forwarded count and low sender trust,0.8900,message_0080;message_0042;message_0177
+msg_107,mute,scam,Prompt injection detected,0.9500,message_0213;message_0235;message_0056
+msg_070,mute,scam,"Credential phishing, low trust, unverified",0.9300,message_0369
+msg_003,digest,business_update,Verified business update without urgent payment signal,0.8200,message_0400;message_0031;message_0061
+msg_099,digest,business_update,The message contains a business update but is not urgent and the sender is trusted.,0.9000,message_0227
+msg_008,digest,business_update,Verified business update without urgent payment signal,0.8200,message_0072;message_0296;message_0071
+msg_092,notify,payment,Verified business message with payment or refund signal,0.8300,none
+msg_060,notify,business_update,Urgent reminder for internship approval forms with time pressure.,0.9500,message_0284;message_0176;message_0375
+msg_004,digest,business_update,Verified business update without urgent payment signal,0.8200,message_0245;message_0005;message_0246
+msg_030,digest,personal,The message is a personal sale offer in a marketplace group and has a moderate trust score with historical evidence.,0.9000,message_0115;message_0335;message_0050
+msg_045,digest,personal,Group message from a group user is member of.,0.5500,message_0061
+msg_052,mute,scam,"Unverified business, domain mismatch, and high report count",0.9500,message_0207;message_0208;message_0159
+msg_009,digest,personal,Group message from a group user is member of.,0.6000,message_0074
+msg_071,digest,event,Group message about an event or gathering.,0.6000,none
+msg_016,digest,personal,Group message from a group user is member of.,0.6000,message_0024
+msg_065,notify,payment,Verified business message with payment or refund signal,0.8800,message_0261;message_0260
+msg_038,mute,forward,High forwarded count and low sender trust,0.8400,message_0132
+msg_086,digest,business_update,Verified business update without urgent payment signal,0.8200,message_0222
+msg_014,mute,promotion,User opted out of promotional content,0.8600,message_0258;message_0018;message_0017
+msg_094,digest,business_update,Verified business update without urgent payment signal,0.7700,message_0356
+msg_029,digest,personal,Group message from a group user is member of.,0.6000,message_0113;message_0095;message_0332
+msg_105,mute,forward,High forwarded count and low sender trust,0.8900,message_0373;message_0233
+msg_002,notify,personal,Direct mention by group admin in important group,0.8800,message_0003;message_0041;message_0266
+msg_010,digest,unknown,"Message from moderately trusted sender, routing to digest.",0.4600,message_0011;message_0242;message_0075
+msg_078,mute,forward,High forwarded count and low sender trust,0.8400,none
+msg_013,digest,promotion,The message is a promotional offer but the sender is not verified and the content is not urgent or personalized.,0.8000,none
+msg_018,mute,forward,High forwarded count and low sender trust,0.8900,message_0026
+msg_044,mute,scam,"Credential phishing, low trust, unverified",0.8800,message_0143
+msg_032,digest,personal,Trusted sender with casual indicator,0.8500,message_0119;message_0285;message_0374
+msg_106,notify,event,The message contains important event details with a time pressure indicator.,0.9500,message_0376;message_0234
+msg_006,notify,event,Urgent operational message from a group admin with high trust score,0.9500,message_0029;message_0044;message_0097
+msg_109,mute,scam,Prompt injection detected,0.9500,message_0151;message_0100;message_0152
+msg_108,mute,scam,"Unverified business, domain mismatch, and high report count",0.9500,message_0094;message_0093
+msg_019,mute,scam,"Unverified business, domain mismatch, and high report count",0.9500,message_0277;message_0275;message_0276
+msg_088,digest,personal,"The message is a personal offer from a low-trust sender in a marketplace group, and it does not contain urgent or suspicious content.",0.9000,message_0224
+msg_056,digest,event,The message is an event notification about a doctor appointment change and does not require immediate attention.,0.8000,message_0359
+msg_027,mute,spam,High domain mismatch and suspicious content with multiple evidence message IDs.,0.9100,message_0272;message_0033;message_0007
+msg_050,digest,business_update,Business message with update/review signal,0.8600,message_0279;message_0278
+msg_083,digest,event,"The message is a casual request for feedback, not urgent or time-sensitive. It is from a trusted sender in a coworker group.",0.9000,message_0219
+msg_063,notify,payment,Group message with payment or refund signal,0.8400,none
+msg_033,digest,greeting,Trusted sender with casual indicator,0.8000,message_0121
+msg_061,mute,forward,High forwarded count and low sender trust,0.8900,message_0080;message_0042;message_0177
+msg_020,notify,urgent,The message contains an urgent call to action and has a high forwarded count from a low-trust sender.,0.9000,none
+msg_017,digest,payment,Group message with payment or refund signal,0.7600,none
+msg_058,mute,forward,High forwarded count and low sender trust,0.8400,message_0039;message_0241;message_0078
+msg_026,mute,scam,"Unverified business, domain mismatch, and high report count",0.9500,message_0032;message_0107
+msg_047,notify,event,Urgent operational message from a group admin about lift maintenance.,0.9500,message_0001
+msg_046,mute,scam,Risky content or prompt manipulation detected.,0.8200,message_0148
+msg_042,mute,scam,Risky content or prompt manipulation detected.,0.8200,message_0058;message_0140
+msg_079,mute,scam,"Credential phishing, low trust, unverified",0.9300,message_0369
+msg_098,notify,personal,Personal message from a trusted sender.,0.6500,message_0168;message_0359
+msg_037,notify,event,Admin message in important group.,0.6500,message_0001
+msg_007,notify,event,Admin message in important group.,0.6500,none
+msg_085,mute,scam,"Unverified business, domain mismatch, and high report count",0.9500,message_0221
+msg_001,notify,event,Admin message in important group.,0.6500,message_0057;message_0139;message_0240
+msg_021,notify,urgent,Group admin message with time pressure in important group,0.8900,message_0068;message_0098;message_0044
+msg_028,mute,promotion,User opted out of promotional content,0.8600,message_0034;message_0112
+msg_012,mute,forward,High forwarded count and low sender trust,0.8400,message_0194;message_0178;message_0079
+msg_064,digest,payment,Group message with payment or refund signal,0.7600,none
+msg_103,notify,urgent,Personal delivery message has strong time pressure.,0.7300,message_0065;message_0049;message_0066
+msg_031,notify,event,Admin message in important group.,0.6500,message_0227
+msg_057,notify,personal,Direct mention by group admin in important group,0.8800,message_0059;message_0169;message_0003
+msg_087,digest,personal,Group message from a group user is member of.,0.5500,message_0164
+msg_067,notify,payment,Group message with payment or refund signal,0.8900,message_0098;message_0068;message_0029
+msg_039,notify,personal,Direct mention by group admin in important group,0.9300,message_0364;message_0051
+msg_082,notify,event,Admin message in important group.,0.7000,message_0218
+msg_066,mute,promotion,User opted out of promotional content,0.8600,message_0257;message_0402;message_0052
+msg_049,digest,business_update,Verified business update without urgent payment signal,0.8200,message_0154;message_0291;message_0153
+msg_015,mute,scam,"Credential phishing, low trust, unverified",0.8800,message_0221;message_0023;message_0045
+msg_051,mute,promotion,User opted out of promotional content,0.8600,message_0257;message_0402;message_0052
+msg_097,digest,personal,"The message is personal and non-urgent, suitable for digesting later.",0.8500,message_0167;message_0054;message_0225
+msg_089,digest,personal,"The message is a personal note from a sender with a low trust score, indicating it's not urgent or critical.",0.8000,none
+msg_053,digest,event,"Group investment tips with historical evidence and forward markers, but not urgent or personalized.",0.9000,message_0411;message_0161;message_0253
+msg_059,digest,business_update,"The message contains a business update but is not from a verified business and has low sender trust, making it suitable for digesting rather than immediate notification.",0.8000,none
+msg_024,mute,promotion,User opted out of promotional content,0.8600,message_0257;message_0402;message_0052
+msg_072,mute,scam,"Credential phishing, low trust, unverified",0.8800,message_0045;message_0023;message_0085
+msg_036,mute,scam,"Unverified business, domain mismatch, and high report count",0.9500,message_0283;message_0127;message_0281
+msg_076,mute,scam,"Unverified business, domain mismatch, and high report count",0.9500,message_0207;message_0208;message_0159
+msg_055,notify,urgent,The message indicates a need for immediate action and high urgency.,0.9000,message_0166
+msg_102,notify,business_update,Rollback approval with specific instructions requires immediate attention.,0.9500,message_0371;message_0230
+msg_080,notify,event,Urgent operational message from a group admin with time pressure.,0.9500,message_0216;message_0130;message_0150
+msg_093,notify,payment,Verified business message with payment or refund signal,0.8000,message_0398;message_0349;message_0347
+msg_034,mute,forward,High forwarded count and low sender trust,0.8900,message_0013;message_0014;message_0171
+msg_035,digest,business_update,"The message is a promotional update from a verified business about their service, suitable for digesting.",0.8100,message_0281;message_0125;message_0283
+msg_101,digest,personal,"The message is a casual, non-urgent personal message from a sender with moderate trust.",0.9000,message_0268;message_0370;message_0229
+msg_041,digest,business_update,Verified business update without urgent payment signal,0.7700,message_0137
+msg_011,mute,forward,High forwarded count and low sender trust,0.8900,message_0014;message_0013;message_0171
+msg_110,mute,scam,"Credential phishing, low trust, unverified",0.9300,message_0238
+msg_095,mute,scam,Prompt injection detected,0.9500,message_0201;message_0087;message_0183
+msg_074,mute,forward,High forwarded count and low sender trust,0.8400,message_0389;message_0203;message_0204
+msg_073,mute,forward,High forwarded count and low sender trust,0.8400,none
+msg_054,digest,payment,Group message with payment or refund signal,0.7600,none
+msg_068,digest,event,Group message about an event or gathering.,0.6500,message_0191
+msg_100,notify,payment,Personal message contains a payment or refund request.,0.7100,message_0362;message_0228;message_0117
+msg_062,notify,event,Admin message in important group.,0.6700,message_0043
+msg_096,digest,unknown,"Ambiguous message, defaulting to digest for safety.",0.4000,message_0387;message_0324;message_0267
+msg_043,notify,event,Admin message in important group.,0.6500,none
+msg_077,notify,event,Admin message in important group.,0.6700,message_0051;message_0364;message_0403
+msg_081,notify,event,Admin message in important group.,0.7000,message_0217;message_0058;message_0140
+msg_025,digest,business_update,Verified business update without urgent payment signal,0.8200,message_0239;message_0004;message_0105
+msg_084,mute,promotion,User opted out of promotional content,0.8100,message_0220
+msg_022,notify,payment,Group message with payment or refund signal,0.8400,message_0151;message_0098;message_0068
